@@ -4,3 +4,5 @@ __pycache__/
 .venv/
 *.pptx
 *.pdf
+/README.md
+/Decision tree assignment.md

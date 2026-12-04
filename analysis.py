@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent
 FEATURES = ['lead_time_days', 'prior_no_shows', 'age', 'distance_miles',
             'sms_reminder', 'new_patient', 'appointment_hour']
 SEED = 42
-ANNUAL_VOLUME = 10000  # Explicit scenario assumption, not a supplied clinic fact.
+ANNUAL_VOLUME = 10000
 UPCOMING = {
     'D': dict(zip(FEATURES, [21, 1, 27, 9.5, 0, 1, 15])),
     'E': dict(zip(FEATURES, [3, 0, 61, 2.0, 1, 0, 9])),
@@ -46,7 +46,7 @@ def fit_model(data):
     x, y = data[FEATURES], data.no_show.eq('no-show').astype(int)
     train, test = train_test_split(np.arange(len(data)), test_size=.30,
                                    stratify=y, random_state=SEED)
-    # Choose one small tree up front; do not tune depth/features against the test set.
+
     model = DecisionTreeClassifier(max_depth=3, min_samples_leaf=15, random_state=SEED)
     model.fit(x.iloc[train], y.iloc[train])
     return model, train, test
