@@ -1,0 +1,3 @@
+plan,TN,FP,FN,TP,accuracy,precision,recall,total_value,per_appointment_value
+baseline,93,0,27,0,0.775,0.0,0.0,-3240,-27.0
+v1,86,7,7,20,0.8833333333333333,0.7407407407407407,0.7407407407407407,-1260,-10.5

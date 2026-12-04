@@ -1,0 +1,86 @@
+{
+  "rows": 400,
+  "train_rows": 280,
+  "test_rows": 120,
+  "total_no_shows": 91,
+  "train_no_shows": 64,
+  "test_no_shows": 27,
+  "features": [
+    "lead_time_days",
+    "prior_no_shows",
+    "age",
+    "distance_miles",
+    "sms_reminder",
+    "new_patient",
+    "appointment_hour"
+  ],
+  "max_depth": 3,
+  "min_samples_leaf": 15,
+  "seed": 42,
+  "training_accuracy": 0.8392857142857143,
+  "baseline": {
+    "TN": 93,
+    "FP": 0,
+    "FN": 27,
+    "TP": 0,
+    "accuracy": 0.775,
+    "precision": 0.0,
+    "recall": 0.0,
+    "total_value": -3240,
+    "per_appointment_value": -27.0
+  },
+  "v1": {
+    "TN": 86,
+    "FP": 7,
+    "FN": 7,
+    "TP": 20,
+    "accuracy": 0.8833333333333333,
+    "precision": 0.7407407407407407,
+    "recall": 0.7407407407407407,
+    "total_value": -1260,
+    "per_appointment_value": -10.5
+  },
+  "annual_volume_assumption": 10000,
+  "annual_baseline_value": -270000.0,
+  "annual_v1_value": -105000.0,
+  "annual_improvement": 165000.0,
+  "upcoming": {
+    "D": {
+      "features": {
+        "lead_time_days": 21,
+        "prior_no_shows": 1,
+        "age": 27,
+        "distance_miles": 9.5,
+        "sms_reminder": 0,
+        "new_patient": 1,
+        "appointment_hour": 15
+      },
+      "decision": "overbook",
+      "leaf": 4,
+      "path": [
+        "prior_no_shows <= 2.5",
+        "sms_reminder <= 0.5",
+        "prior_no_shows > 0.5"
+      ]
+    },
+    "E": {
+      "features": {
+        "lead_time_days": 3,
+        "prior_no_shows": 0,
+        "age": 61,
+        "distance_miles": 2.0,
+        "sms_reminder": 1,
+        "new_patient": 0,
+        "appointment_hour": 9
+      },
+      "decision": "hold",
+      "leaf": 6,
+      "path": [
+        "prior_no_shows <= 2.5",
+        "sms_reminder > 0.5",
+        "prior_no_shows <= 1.5"
+      ]
+    }
+  },
+  "source_sha256": "d20e3acf0837b4a19690da304ec79deb90826a7f633658aa18afd4089d9c2715"
+}

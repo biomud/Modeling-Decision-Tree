@@ -1,0 +1,10 @@
+node,feature,threshold,left,right,train_count,predicted_class
+0,prior_no_shows,2.5,1,8,280,0
+1,sms_reminder,0.5,2,5,263,0
+2,prior_no_shows,0.5,3,4,108,0
+3,leaf,,-1,-1,56,0
+4,leaf,,-1,-1,52,1
+5,prior_no_shows,1.5,6,7,155,0
+6,leaf,,-1,-1,139,0
+7,leaf,,-1,-1,16,0
+8,leaf,,-1,-1,17,1
